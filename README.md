@@ -42,10 +42,12 @@ In person across Buckeye, the West Valley and the Phoenix metro. Remote anywhere
 - **Specialists** (web design, IT and networking, bookkeeping, legal): I send out what's outside my lane and like having people I trust to send it to.
 
 ## Toolbelt
-Zapier · n8n · Google Apps Script · Google Workspace · Twilio · Python · Node.js · Square, Clover, Toast, Lightspeed · AI-assisted building and testing
+Zapier · n8n · Google Apps Script · Google Workspace · Quo · Twilio · Python · Node.js · Square, Clover, Toast, Lightspeed · AI-assisted building and testing
 
 ## Work
-Client work stays private. Case studies are published only with the client's written permission.
+Client work stays private. A client is named only with their written permission; otherwise case studies are anonymized and show no real customer data.
+
+- [Case study 01: Customer follow-up at a local CBD shop](case-studies/01-cbd-shop-follow-up/): register → Zapier → Google Sheets → texts and call lists for a two-location retail shop
 
 ## Contact
 **Mark Nadyuk**, Founder · [nadyuksystems@mail.grokbot.com](mailto:nadyuksystems@mail.grokbot.com)
