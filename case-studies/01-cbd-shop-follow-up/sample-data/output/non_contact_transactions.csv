@@ -1,0 +1,6 @@
+Sale ID,Sale Date,Store,Customer Code,First Name,Last Name,Phone,Email,Total,SMS Consent,SMS Consent Date
+S-1003,2026-06-03,Store 1,WALKIN,,,,,18.00,,
+S-1005,2026-06-05,Store 2,DoorDash,DoorDash,Order,,,33.25,,
+S-1008,2026-06-09,Store 1,Cash Sale,,,,,12.00,,
+S-1011,2026-06-14,Store 2,UberEats,UberEats,Delivery,,,40.00,,
+S-1015,2026-06-22,Store 1,TEST,Test,Test,(480) 555-0000,test@example.com,0.01,,

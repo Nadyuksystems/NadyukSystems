@@ -1,0 +1,27 @@
+Sale ID,Sale Date,Store,Customer Code,First Name,Last Name,Phone,Email,Total,SMS Consent,SMS Consent Date
+S-1001,2026-06-02,Store 1,C-0001,Sample,Customer A,(480) 555-0101,Sample.A@Example.com,42.00,OPTED_IN,2026-06-02T14:05:00
+S-1002,2026-06-03,Store 2,C-0002,Sample,Customer B,480.555.0102,sample.b@example.com,65.50,,
+S-1003,2026-06-03,Store 1,WALKIN,,,,,18.00,,
+S-1004,2026-06-04,Store 1,C-0003,Sample,Customer C,+1 480 555 0103,sample.c@example.com,120.00,OPTED_IN,2026-05-11T10:30:00
+S-1005,2026-06-05,Store 2,DoorDash,DoorDash,Order,,,33.25,,
+S-1006,2026-06-06,Store 1,C-0003,Sample,Customer C,4805550103,sample.c@example.com,95.00,OPTED_IN,2026-05-11T10:30:00
+S-1007,2026-06-08,Store 2,C-0004,Sample,Customer D,(480) 555-0104,,28.00,,
+S-1008,2026-06-09,Store 1,Cash Sale,,,,,12.00,,
+S-1009,2026-06-10,Store 2,C-0005,Sample,Customer E,(480) 555-0105,sample.e@example.com,74.00,,
+S-1010,2026-06-12,Store 1,C-0006,Sample,Customer F,,sample.f@example.com,51.00,,
+S-1011,2026-06-14,Store 2,UberEats,UberEats,Delivery,,,40.00,,
+S-1012,2026-06-15,Store 1,C-0003,Sample,Customer C,(480) 555-0103,sample.c@example.com,110.00,OPTED_IN,2026-05-11T10:30:00
+S-1013,2026-06-18,Store 2,C-0007,Sample,Customer G,(480) 555-0107,sample.g@example.com,22.00,,
+S-1013,2026-06-18,Store 2,C-0007,Sample,Customer G,(480) 555-0107,sample.g@example.com,22.00,,
+S-1014,2026-06-20,Store 2,C-0002,Sample,Customer B,(480) 555-0102,sample.b@example.com,58.00,,
+S-1015,2026-06-22,Store 1,TEST,Test,Test,(480) 555-0000,test@example.com,0.01,,
+S-1016,2026-06-25,Store 1,C-0008,Sample,Customer H,(480) 555-0108,sample.h@example.com,89.00,OPTED_IN,2026-06-25T16:40:00
+S-1017,2026-07-01,Store 2,C-0009,Sample,Customer I,(480) 555-0109,sample.i@example.com,36.00,,
+S-1018,2026-07-05,Store 1,C-0003,Sample,Customer C,(480) 555-0103,sample.c@example.com,130.00,OPTED_IN,2026-05-11T10:30:00
+S-1019,2026-07-09,Store 1,C-0010,Sample,Customer J,(480) 555-0110,sample.j@example.com,47.00,OPTED_IN,
+S-1020,2026-07-15,Store 2,C-0005,Sample,Customer E,(480) 555-0105,sample.e@example.com,81.00,,
+S-1021,2026-07-20,Store 1,C-0008,Sample,Customer H,(480) 555-0108,sample.h@example.com,92.00,OPTED_IN,2026-06-25T16:40:00
+S-1022,2026-07-28,Store 1,C-0003,Sample,Customer C,(480) 555-0103,sample.c@example.com,105.00,OPTED_IN,2026-05-11T10:30:00
+S-1023,2026-07-29,Store 2,C-0011,Sample,Customer K,(480) 555-0111,SAMPLE.K@example.com,64.00,,
+S-1024,2026-08-02,Store 1,C-0001,Sample,Customer A,(480) 555-0101,sample.a@example.com,39.00,OPTED_IN,2026-06-02T14:05:00
+S-1025,2026-08-03,Store 2,C-0012,Sample,Customer L,(480) 555-0112,sample.l@example.com,55.00,OPTED_IN,2026-08-03T11:15:00

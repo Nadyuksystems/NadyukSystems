@@ -26,6 +26,9 @@ flowchart LR
     C -->|names and numbers| H[Caller ID in Quo<br/>for staff]
 ```
 
+![Master customer list, sample data only](images/master-customer-list-sample.png)
+*The master customer list, shown with fake sample customers. No real customer information.*
+
 - **One master customer list** the owner owns, with both stores and the old history merged, de-duplicated and cleaned up.
 - **An automatic feed** from the register through Zapier, so new sales update the list without anyone typing.
 - **A daily call list** for staff, highest-value customers first, with a short opener.
@@ -60,6 +63,33 @@ These came from things breaking during the build. They're now standard on every 
 The owner's feedback wasn't about a sales number. It was about peace of mind. With the system running, he knew his stores were being tracked and followed up on even when he wasn't there, including the time he spent out with his son. Just knowing something was covering for him mattered.
 
 He has since referred me to other businesses and brands, in his neighborhood, across the Valley and remotely.
+
+## See how it works
+
+You don't have to take my word for any of the above. This folder has a working rebuild of the logic, run only on made-up data:
+
+| File | What it shows |
+| :--- | :--- |
+| [`sheet-blueprint.md`](sheet-blueprint.md) | Every tab, column and follow-up rule in the sheet, and which ones automations are allowed to touch |
+| [`sample-data/`](sample-data/) | A fake register export and a fake old spreadsheet, messy on purpose: walk-ins, delivery orders, a test sale, a double-fired sale, five phone formats, a bad number, and a "consent" with no timestamp |
+| [`scripts/clean_customers.py`](scripts/clean_customers.py) | Cleans, merges and segments those files into one list with a next action for every customer. Python standard library only |
+| [`sample-data/output/`](sample-data/output/) | What the script produces, so you can see the result without running it |
+
+```bash
+cd scripts
+python clean_customers.py
+python -m unittest test_clean_customers.py
+```
+
+```
+As of 2026-08-11
+  register rows in ........ 26
+  double-fired sales ...... 1 dropped
+  placeholder rows ........ 5 moved to non_contact_transactions.csv
+  legacy rows in .......... 8 (4 matched an existing customer)
+  phones needing review ... 1
+  clean customers out ..... 16
+```
 
 ## What happened next
 

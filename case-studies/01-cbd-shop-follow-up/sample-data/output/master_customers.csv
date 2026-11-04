@@ -1,0 +1,17 @@
+customer_id,name,phone_e164,email,store,last_visit,days_since,visits,total_spend,segment,text_consent,consent_date,birthday,next_action,sources
+SAMPLE-001,Sample Customer C,+14805550103,sample.c@example.com,Store 1,2026-07-28,14,27,2540.00,VIP,Yes,2026-05-11T10:30:00,1975-09-02,Personal thank-you,legacy+register
+SAMPLE-002,Sample Customer B,+14805550102,sample.b@example.com,Store 2,2026-06-20,52,11,533.50,VIP,No,,1988-03-21,Personal thank-you,legacy+register
+SAMPLE-003,Sample Customer M,+14805550113,sample.m@example.com,Store 2,2025-04-18,480,7,350.00,Win-back,No,,1969-11-30,Staff call,legacy
+SAMPLE-004,Sample Customer F,,sample.f@example.com,Store 1,2026-06-12,60,5,239.00,Lapsed,No,,1992-07-14,Email / in-store consent ask,legacy+register
+SAMPLE-005,Sample Customer H,+14805550108,sample.h@example.com,Store 1,2026-07-20,22,2,181.00,Active,Yes,2026-06-25T16:40:00,,None,register
+SAMPLE-006,Sample Customer E,+14805550105,sample.e@example.com,Store 2,2026-07-15,27,2,155.00,Active,No,,,None,register
+SAMPLE-007,Sample Customer O,,sample.o@example.com,Store 1,2025-08-09,367,5,140.00,Win-back,No,,1990-02-02,Email / in-store consent ask,legacy
+SAMPLE-008,Sample Customer D,+14805550104,sample.d@example.com,Store 2,2026-06-08,64,4,124.00,Lapsed,No,,,Staff call,legacy+register
+SAMPLE-009,Sample Customer A,+14805550101,sample.a@example.com,Store 1,2026-08-02,9,2,81.00,Active,Yes,2026-06-02T14:05:00,,None,register
+SAMPLE-010,Sample Customer K,+14805550111,sample.k@example.com,Store 2,2026-07-29,13,1,64.00,First-time,No,,,Staff call,register
+SAMPLE-011,Sample Customer N,+14805550114,sample.n@example.com,Store 1,2024-12-01,618,2,61.00,Win-back,No,,,Staff call,legacy
+SAMPLE-012,Sample Customer L,+14805550112,sample.l@example.com,Store 2,2026-08-03,8,1,55.00,First-time,Yes,2026-08-03T11:15:00,,Auto check-in text,register
+SAMPLE-013,Sample Customer J,+14805550110,sample.j@example.com,Store 1,2026-07-09,33,1,47.00,First-time,No,,,Staff call,register
+SAMPLE-014,Sample Customer I,+14805550109,sample.i@example.com,Store 2,2026-07-01,41,1,36.00,First-time,No,,,Staff call,register
+SAMPLE-015,Sample Customer P,+14805550116,,Store 2,2025-02-11,546,1,25.00,Win-back,No,,,Staff call,legacy
+SAMPLE-016,Sample Customer G,+14805550107,sample.g@example.com,Store 2,2026-06-18,54,1,22.00,Lapsed,No,,,Staff call,register
