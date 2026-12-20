@@ -54,6 +54,6 @@ No care plan is required. Every system comes with a how-to so your team can run 
 
 Start with the free intro call. If it's outside my lane, I'll tell you and point you to someone I trust.
 
-**Mark Nadyuk**, Founder · [mark@nadyuksystems.com](mailto:mark@nadyuksystems.com)
+**Mark Nadyuk**, Founder · [nadyuksystems.com](https://nadyuksystems.com) · [mark@nadyuksystems.com](mailto:mark@nadyuksystems.com) · [Book a free 15-min call](https://calendar.app.google/HAQJSEvf9MkGTrtU7)
 
 [← Back to Nadyuk Systems](README.md)
