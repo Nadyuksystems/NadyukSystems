@@ -70,4 +70,4 @@ Client work stays private. A client is named only with their written permission;
 - [Case study 02: The toolkit behind a full-stack build](case-studies/02-full-stack-toolkit/): the tools, safety practices and how-tos from 1,233 commits on an in-house app, and what they mean for a business
 
 ## Contact
-**Mark Nadyuk**, Founder · [nadyuksystems@mail.grokbot.com](mailto:nadyuksystems@mail.grokbot.com)
+**Mark Nadyuk**, Founder · [mark@nadyuksystems.com](mailto:mark@nadyuksystems.com)

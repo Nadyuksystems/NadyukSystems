@@ -54,6 +54,6 @@ No care plan is required. Every system comes with a how-to so your team can run 
 
 Start with the free intro call. If it's outside my lane, I'll tell you and point you to someone I trust.
 
-**Mark Nadyuk**, Founder · [nadyuksystems@mail.grokbot.com](mailto:nadyuksystems@mail.grokbot.com)
+**Mark Nadyuk**, Founder · [mark@nadyuksystems.com](mailto:mark@nadyuksystems.com)
 
 [← Back to Nadyuk Systems](README.md)
